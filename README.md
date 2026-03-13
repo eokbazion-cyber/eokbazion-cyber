@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Evan 👋
 
-<!--
-**eokbazion-cyber/eokbazion-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cybersecurity Student at UNLV  
+🔐 Focused on SOC & Incident Response  
+💻 Building hands-on projects in:
+- Network traffic analysis (Wireshark)
+- Linux fundamentals
+- TCP/IP & DNS analysis
+- Threat detection concepts
 
-Here are some ideas to get you started:
+## Current Projects
+- Network Traffic Analysis with Wireshark
+- (More projects coming soon)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Las Vegas, NV
+
