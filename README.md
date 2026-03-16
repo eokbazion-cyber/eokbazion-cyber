@@ -10,7 +10,8 @@
 
 ## Current Projects
 - Network Traffic Analysis with Wireshark
-- (More projects coming soon)
+- Linux Host-Based Intrusion Detection (Auditd)
+- (More projects coming soon!)
 
 📍 Las Vegas, NV
 
